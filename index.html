@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="full-img" id="fullImgBox">
+    <img src="box10.jpg" id="fullImg">
+    <span onclick="closeFullImg()">X</span>
+    </div>
+
+    <div class="img-gallery">
+      <img src="box10.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box3_image.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box4_image.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box5_image.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box6_image.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box7_image.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box.9.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box11.jpg" class="photo" onclick="openFullImg(this.src)">
+      <img src="box12.jpg" class="photo" onclick="openFullImg(this.src)">
+    </div>
+    
+    <script>
+        let fullImgBox = document.getElementById("fullImgBox");
+let fullImg = document.getElementById("fullImg");
+
+function openFullImg(pic){
+    fullImgBox.style.display = "flex";
+    fullImg.src = pic;
+}
+
+function closeFullImg(){
+    fullImgBox.style.display = "none";
+}
+    </script>
+</body>
+</html>
